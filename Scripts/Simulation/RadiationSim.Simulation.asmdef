@@ -1,0 +1,17 @@
+{
+    "name": "RadiationSim.Simulation",
+    "rootNamespace": "RadiationSim.Simulation",
+    "references": [
+        "GUID:e4b935b01473f36439d862ad92a385f6",
+        "GUID:3637cdf62a2697b41a500339ff053adf"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

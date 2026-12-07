@@ -1,0 +1,26 @@
+fileFormatVersion: 2
+guid: 6ab3f9f1c50ca16488e64ac4e8d0015e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - PanelBackgroundSprite: {fileID: 21300000, guid: f9a3beb9430e27d4ea4bcfc1b16c7fa0,
+      type: 3}
+  - ButtonSprite: {fileID: 21300000, guid: 36c1f20e767760a40abf674c0f369c12, type: 3}
+  - LeadPrefab: {fileID: 4475667213910678990, guid: cd4a84104e1c68d4d8c2c5d8a73bce33,
+      type: 3}
+  - ConcretePrefab: {fileID: 2484785679350733406, guid: 75b4df2922b786247b655d92988b2408,
+      type: 3}
+  - MirrorPrefab: {fileID: 4106183980015871720, guid: 9bc390d8d153e684b9d75977c40fd16b,
+      type: 3}
+  - MagnetPrefab: {fileID: 4875066832739977915, guid: 9fea3ebeb2e4a7d40a7b447bf5fc8847,
+      type: 3}
+  - ModeratorPrefab: {fileID: 7362882498479554453, guid: 9ff489f37c80b254196dac7b6a4f390b,
+      type: 3}
+  - GraphitePrefab: {fileID: 3834955095862095929, guid: 396d1cd2b6643524381d7cb41e34f184,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

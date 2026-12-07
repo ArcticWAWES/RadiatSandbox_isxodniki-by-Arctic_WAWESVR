@@ -1,0 +1,20 @@
+{
+    "name": "RadiationSim.UI",
+    "rootNamespace": "RadiationSim.UI",
+    "references": [
+        "RadiationSim.Simulation",
+        "RadiationSim.Interaction",
+        "Unity.TextMeshPro",
+        "NewAssembly",
+        "RadiationSim.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
