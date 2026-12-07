@@ -1,0 +1,166 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5721505178512553962
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7.7781696
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.0741434
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4683669308469848369, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 0e48da44c37ee8444a6a7fd296686ce8, type: 2}
+    - target: {fileID: 919132149155446097, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      propertyPath: m_Name
+      value: Magnet
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: -8700617353114198275, guid: 9a500b236044a5f4fa7a3cc83870ab3d, type: 3}
+    - {fileID: 65702495048144492, guid: 9a500b236044a5f4fa7a3cc83870ab3d, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1364816125950729370}
+    - targetCorrespondingSourceObject: {fileID: -8391222552659086748, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 876367822555676533}
+    - targetCorrespondingSourceObject: {fileID: -8391222552659086748, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2136618788526130812}
+  m_SourcePrefab: {fileID: 100100000, guid: 9a500b236044a5f4fa7a3cc83870ab3d, type: 3}
+--- !u!1 &4875066832739977915 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+    type: 3}
+  m_PrefabInstance: {fileID: 5721505178512553962}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1364816125950729370
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4875066832739977915}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &4965989524603553166 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8391222552659086748, guid: 9a500b236044a5f4fa7a3cc83870ab3d,
+    type: 3}
+  m_PrefabInstance: {fileID: 5721505178512553962}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &876367822555676533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4965989524603553166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0a821a64142bb547be7f5a0192d08d7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DisplayName: "\u041C\u0430\u0433\u043D\u0438\u0442"
+  CanMove: 1
+  CanRotate: 1
+--- !u!114 &2136618788526130812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4965989524603553166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88cc21eca00eece4aaafd23ea562ddef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  FieldStrength: 15
+  Radius: 3
